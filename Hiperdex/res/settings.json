@@ -1,0 +1,56 @@
+[
+	{
+		"type": "group",
+		"title": "Content",
+		"items": [
+			{
+				"type": "select",
+				"key": "maxRating",
+				"title": "Default Max Rating",
+				"values": [
+					"pornographic",
+					"erotica",
+					"suggestive",
+					"safe"
+				],
+				"titles": [
+					"Pornographic",
+					"Erotica",
+					"Suggestive",
+					"Safe"
+				],
+				"default": "pornographic",
+				"refreshes": [
+					"content"
+				]
+			}
+		]
+	},
+	{
+		"type": "group",
+		"title": "Title Cleaning",
+		"items": [
+			{
+				"type": "switch",
+				"key": "removeTitleVersion",
+				"title": "Remove Version Tags",
+				"subtitle": "Removes tags like (Official) or (Uncensored) from titles",
+				"default": false,
+				"refreshes": [
+					"content"
+				]
+			},
+			{
+				"type": "switch",
+				"key": "noRemoveTitleBrowsing",
+				"title": "Keep Original Titles While Browsing",
+				"subtitle": "Only clean titles on the manga details page",
+				"requires": "removeTitleVersion",
+				"default": false,
+				"refreshes": [
+					"content"
+				]
+			}
+		]
+	}
+]

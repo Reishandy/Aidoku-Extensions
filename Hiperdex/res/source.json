@@ -1,0 +1,33 @@
+{
+	"info": {
+		"id": "en.hiperdex",
+		"name": "Hiperdex",
+		"version": 1,
+		"url": "https://hiperdex.tv",
+		"contentRating": 1,
+		"languages": [
+			"en"
+		]
+	},
+	"listings": [
+		{
+			"id": "popular",
+			"name": "Popular"
+		},
+		{
+			"id": "recent",
+			"name": "Latest"
+		},
+		{
+			"id": "score",
+			"name": "Top Rated"
+		},
+		{
+			"id": "newest",
+			"name": "Newest"
+		}
+	],
+	"config": {
+		"supportsTagSearch": true
+	}
+}

@@ -1,0 +1,85 @@
+[
+	{
+		"type": "sort",
+		"id": "sort",
+		"title": "Sort By",
+		"canAscend": false,
+		"options": [
+			"Relevance",
+			"Popularity",
+			"Score",
+			"Recent Updated",
+			"Newest",
+			"Oldest",
+			"A-Z"
+		],
+		"default": {
+			"index": 0,
+			"ascending": false
+		}
+	},
+	{
+		"type": "select",
+		"id": "contentRating",
+		"title": "Rating",
+		"options": [
+			"All",
+			"Pornographic",
+			"Erotica",
+			"Suggestive",
+			"Safe"
+		],
+		"ids": [
+			"",
+			"pornographic",
+			"erotica",
+			"suggestive",
+			"safe"
+		],
+		"default": ""
+	},
+	{
+		"type": "select",
+		"id": "type",
+		"title": "Type",
+		"options": [
+			"All",
+			"Manga",
+			"Manhwa",
+			"Manhua",
+			"Novel",
+			"Webtoon",
+			"One Shot"
+		],
+		"ids": [
+			"",
+			"manga",
+			"manhwa",
+			"manhua",
+			"novel",
+			"webtoon",
+			"one_shot"
+		],
+		"default": ""
+	},
+	{
+		"type": "select",
+		"id": "status",
+		"title": "Status",
+		"options": [
+			"All",
+			"Ongoing",
+			"Completed",
+			"Hiatus",
+			"Canceled"
+		],
+		"ids": [
+			"",
+			"ongoing",
+			"completed",
+			"hiatus",
+			"cancelled"
+		],
+		"default": ""
+	}
+]
