@@ -1,0 +1,4 @@
+**/target/
+**/*.aix
+.git/
+.DS_Store
