@@ -1,0 +1,37 @@
+{
+	"info": {
+		"id": "multi.asmhentai",
+		"name": "AsmHentai",
+		"version": 1,
+		"url": "https://asmhentai.com",
+		"contentRating": 2,
+		"languages": [
+			"en",
+			"ja",
+			"zh"
+		]
+	},
+	"listings": [
+		{
+			"id": "popular",
+			"name": "Popular"
+		},
+		{
+			"id": "latest",
+			"name": "Latest"
+		},
+		{
+			"id": "speechless",
+			"name": "Speechless"
+		},
+		{
+			"id": "random",
+			"name": "Random"
+		}
+	],
+	"config": {
+		"languageSelectType": "multi",
+		"supportsTagSearch": true,
+		"supportsArtistSearch": true
+	}
+}

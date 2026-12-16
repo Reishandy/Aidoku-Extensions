@@ -1,0 +1,18 @@
+[
+	{
+		"type": "group",
+		"title": "Display",
+		"items": [
+			{
+				"type": "switch",
+				"key": "shortTitle",
+				"title": "Display Short Titles",
+				"subtitle": "Hide bracketed metadata like [Artist] and (Parody) from titles",
+				"default": false,
+				"refreshes": [
+					"content"
+				]
+			}
+		]
+	}
+]

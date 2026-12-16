@@ -1,0 +1,36 @@
+[
+	{
+		"type": "note",
+		"text": "HINT: Separate search terms with comma (,). String query search does not support Sort."
+	},
+	{
+		"type": "sort",
+		"id": "sort",
+		"title": "Sort By",
+		"canAscend": false,
+		"options": [
+			"Popular",
+			"Latest"
+		],
+		"default": {
+			"index": 0,
+			"ascending": false
+		}
+	},
+	{
+		"type": "check",
+		"id": "speechless",
+		"title": "Speechless",
+		"name": "Show speechless items only",
+		"canExclude": false,
+		"default": false
+	},
+	{
+		"type": "check",
+		"id": "random",
+		"title": "Random",
+		"name": "Random manga",
+		"canExclude": false,
+		"default": false
+	}
+]
