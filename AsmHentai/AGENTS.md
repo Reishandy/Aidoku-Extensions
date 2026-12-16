@@ -12,3 +12,4 @@
   - `/random/` redirects (302) to `/g/{id}/`; extract the gallery ID from `input#load_id` / `input#gallery_id` in the returned HTML rather than using `Response::get_url()` so `minAppVersion` remains compatible with Aidoku 0.7+.
   - `images.asmhentai.com` serves images directly without `Referer` (do NOT add `ImageRequestProvider` with `Referer`, as `HEAD` or extra headers can time out).
   - Rate limit: 3 requests/second (`set_rate_limit(3, 1, TimeUnit::Seconds)`).
+  - Omit `config.languageSelectType` in `res/source.json`: `AidokuRunner` on iOS defaults to `multiple` when omitted, whereas `"multi"` fails iOS JSON decoding and `"multiple"` fails `aidoku-rs`'s `source.schema.json`.
