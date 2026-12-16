@@ -18,6 +18,7 @@ A small personal workshop of Rust/WASM extensions for [Aidoku](https://aidoku.ap
 | --- | --- | --- | --- | --- |
 | AsmHentai | `multi.asmhentai` | `en`, `ja`, `zh` | NSFW | [AsmHentai/](AsmHentai/) |
 | Hiperdex | `en.hiperdex` | `en` | Contains NSFW | [Hiperdex/](Hiperdex/) |
+| IMHentai | `multi.imhentai` | `en`, `ja`, `es`, `fr`, `ko`, `de`, `ru` | NSFW | [IMHentai/](IMHentai/) |
 
 ## Automatic Updates
 
